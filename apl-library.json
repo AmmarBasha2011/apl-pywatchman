@@ -1,20 +1,20 @@
 {
-  "name": "pywatchman",
-  "package": "pywatchman",
-  "version": "1.0.0",
-  "title": "مكتبة pywatchman — مكتبة pywatchman للغة APL للغة APL",
-  "description": "مكتبة pywatchman للغة APL. كلمات عربية للغة APL تلف حزمة pywatchman.",
-  "entry": "pywatchman_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pywatchman"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pywatchman"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pywatchman"
+ "name": "pywatchman",
+ "package": "pywatchman",
+ "version": "1.0.0",
+ "title": "مكتبة pywatchman للغة APL",
+ "description": "مكتبة pywatchman للغة APL. كلمات عربية للغة APL تلف حزمة pywatchman.",
+ "entry": "pywatchman_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pywatchman"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pywatchman"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pywatchman"
 }
